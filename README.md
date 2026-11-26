@@ -67,7 +67,7 @@ Key points:
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
-## TABULATION LASER Characteristics (1310 nm)
+## TABULATION LASER Characteristics (1310 nm).
 
 | Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
 |-----------------------------|------------------------------|
